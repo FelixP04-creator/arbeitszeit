@@ -1,10 +1,19 @@
 # Stundenklar
 
+[![Live](https://img.shields.io/badge/live-arbeitszeit-592100?style=flat-square)](https://felixp04-creator.github.io/arbeitszeit/)
+[![PWA](https://img.shields.io/badge/PWA-installierbar-5A0FC8?style=flat-square)](#)
+[![React](https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white)](#)
+[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white)](#)
+
 Persönlicher Arbeitszeit-, Lohn- und Trinkgeld-Tracker für den Minijob. Läuft als
 installierbare Web-App (PWA) komplett im Browser, speichert lokal in IndexedDB und
 schreibt Schichten auf Wunsch in den Google Kalender.
 
 **Live:** https://felixp04-creator.github.io/arbeitszeit/
+
+| Hell | Dunkel |
+| :---: | :---: |
+| ![Dashboard im Hellmodus](docs/dashboard.png) | ![Dashboard im Dunkelmodus](docs/dashboard-dark.png) |
 
 ## Funktionen
 
