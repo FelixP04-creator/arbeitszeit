@@ -353,7 +353,7 @@ export function Setup() {
             disabled={syncBusy || !settings.googleClientId}
             icon={<Icon name="refresh" size={16} />}
           >
-            {syncBusy ? 'Gleiche ab…' : 'Alle übertragen'}
+            {syncBusy ? 'Gleiche ab…' : 'Übertragen'}
           </Button>
         </div>
         {pendingSyncCount > 0 ? (
@@ -423,7 +423,7 @@ export function Setup() {
         <CardHead title="Datensicherung" sub="Alle Daten liegen lokal in diesem Browser." />
         <div className="backup-grid">
           <Button variant="secondary" icon={<Icon name="download" size={18} />} onClick={handleExportJson}>
-            JSON-Backup
+            Backup
           </Button>
           <label className="btn btn--secondary file-label">
             <Icon name="upload" size={18} />
@@ -459,7 +459,6 @@ export function Setup() {
         <CardHead
           title="App installieren"
           sub={isStandalone ? 'Läuft bereits als installierte App.' : 'Zum Home-Bildschirm hinzufügen.'}
-          right={<Badge tone="accent">{entries.length} Einträge</Badge>}
         />
         {installPrompt ? (
           <Button className="btn--full" onClick={handleInstall} icon={<Icon name="download" size={18} />}>
